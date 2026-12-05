@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Lumora AI Camera</string>
+    <string name="app_tagline">Capture Reality. Enhance Naturally.</string>
+    <string name="nav_camera">Camera</string>
+    <string name="nav_gallery">Gallery</string>
+    <string name="nav_studio">AI Studio</string>
+    <string name="nav_settings">Settings</string>
+    <string name="badge_natural_pro">NATURAL PRO</string>
+    <string name="badge_original">ORIGINAL</string>
+    <string name="action_capture">Capture Photograph</string>
+    <string name="action_switch_camera">Switch Camera Lens</string>
+    <string name="action_flash_mode">Toggle Flash Mode</string>
+    <string name="action_reset_original">Reset to Original</string>
+    <string name="action_save_export">Export High-Res</string>
+    <string name="action_share_photo">Share Photograph</string>
+    <string name="privacy_cloud_consent_title">Explicit Cloud Gemini Consent</string>
+    <string name="privacy_cloud_consent_desc">Photographs are processed 100% locally by default. Enable Cloud Gemini Analysis only if you consent to sending a downsampled preview frame to Firebase AI Logic for scene recommendations or creative remixing.</string>
+</resources>

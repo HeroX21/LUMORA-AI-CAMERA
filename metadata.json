@@ -1,0 +1,6 @@
+{
+  "name": "Lumora AI Camera",
+  "description": "Professional computational photography camera with deterministic Natural Pro enhancement and hybrid Gemini AI scene analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
